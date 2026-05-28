@@ -47,3 +47,4 @@ Para rodar o seu projeto, você deve clicar no botão de play na parte superior 
 ## 📚 Mais informações do curso
 
 Gostou do projeto e quer conhecer mais? Você pode [acessar o curso](https://cursos.alura.com.br/course/arquitetura-de-apps-ios-view-code-2) que desenvolve o projeto!
+# swiftBankApp
